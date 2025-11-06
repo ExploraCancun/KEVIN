@@ -1,0 +1,251 @@
+/* Estilos Generales y Reseteo */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+h1, h2, h3 {
+    color: #cc0000; /* Color principal de las motos: Rojo */
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* 1. Cabecera (Header) */
+.main-header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.logo strong {
+    color: #cc0000;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: #cc0000;
+}
+
+.nav-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    display: none; /* Oculto por defecto en escritorio */
+}
+
+/* 2. Sección Principal (Hero) */
+.hero {
+    /* ESPACIO PARA IMAGEN: Sustituir con tu URL de imagen */
+    background: url('placeholder-moto.jpg') no-repeat center center/cover;
+    background-color: #333; /* Color de fallback */
+    color: white;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #cc0000;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #990000;
+}
+
+/* 3. Modelos Destacados */
+.models-section {
+    background-color: white;
+}
+
+.models-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.model-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.model-card:hover {
+    transform: translateY(-5px);
+}
+
+.details-link {
+    color: #cc0000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 4. Sobre Nosotros */
+.about-us {
+    background-color: #f9f9f9;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.features-grid div {
+    width: 200px;
+    padding: 15px;
+    border-left: 3px solid #cc0000;
+    text-align: left;
+}
+
+/* 5. CTA Secundaria */
+.cta-secondary {
+    background-color: #333;
+    color: white;
+}
+
+.cta-secondary h2 {
+    color: white;
+}
+
+.contact-form input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 250px;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 6. Pie de Página (Footer) */
+footer {
+    background-color: #1a1a1a;
+    color: #ccc;
+    padding: 30px 20px 10px;
+    text-align: left;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.footer-content h4 {
+    color: white;
+    border-bottom: 2px solid #cc0000;
+    padding-bottom: 5px;
+}
+
+.footer-content a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+/* Media Queries para Responsividad Móvil */
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px; /* Debajo del header */
+        left: 0;
+        background-color: #1a1a1a;
+        padding-bottom: 10px;
+    }
+
+    .main-nav a {
+        margin: 10px 0;
+        padding: 10px 20px;
+        text-align: center;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-toggle {
+        display: block; /* Mostrar el botón de menú */
+    }
+
+    .nav-active {
+        display: flex; /* Mostrar el menú cuando está activo */
+    }
+
+    .models-grid, .features-grid, .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .model-card, .features-grid div, .contact-form input {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
